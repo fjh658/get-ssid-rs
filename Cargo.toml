@@ -1,0 +1,13 @@
+[package]
+name = "get-ssid-rust"
+version = "1.0.0"
+edition = "2021"
+license = "MIT"
+description = "Print current Wi‑Fi SSID on macOS without Location/TCC by correlating SystemConfiguration with the system known-networks plist."
+readme = "README.md"
+
+[dependencies]
+libc = "0.2"
+core-foundation = "0.9"
+core-foundation-sys = "0.8"
+plist = "1.6"
